@@ -1,0 +1,48 @@
+2026-03-26 09:32:34 | INFO     | trading_bot | Logging initialised. Log file: /home/claude/trading_bot/logs/trading_bot_20260326.log
+2026-03-26 09:32:38 | INFO     | trading_bot | Logging initialised. Log file: /home/claude/trading_bot/logs/trading_bot_20260326.log
+2026-03-26 09:32:38 | WARNING  | trading_bot | Validation error: --price is required for LIMIT orders.
+2026-03-26 17:10:35 | INFO     | trading_bot | Logging initialised. Log file: C:\Users\Rinku\Downloads\trading_bot\trading_bot\logs\trading_bot_20260326.log
+2026-03-26 17:10:35 | INFO     | trading_bot | CLI dispatch — symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None stop=None
+2026-03-26 17:10:35 | INFO     | trading_bot | Submitting MARKET BUY BTCUSDT qty=0.001
+2026-03-26 17:10:35 | INFO     | trading_bot | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'TYPE': 'MARKET', 'quantity': 0.001}
+2026-03-26 17:10:35 | ERROR    | trading_bot | API error -4164: Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-26 17:10:35 | ERROR    | trading_bot | BinanceAPIError: Binance API error -4164: Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-26 17:11:22 | INFO     | trading_bot | Logging initialised. Log file: C:\Users\Rinku\Downloads\trading_bot\trading_bot\logs\trading_bot_20260326.log
+2026-03-26 17:11:22 | INFO     | trading_bot | CLI dispatch — symbol=BTCUSDT side=BUY type=MARKET qty=100.0 price=None stop=None
+2026-03-26 17:11:22 | INFO     | trading_bot | Submitting MARKET BUY BTCUSDT qty=100.0
+2026-03-26 17:11:22 | INFO     | trading_bot | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'TYPE': 'MARKET', 'quantity': 100.0}
+2026-03-26 17:11:22 | ERROR    | trading_bot | API error -2019: Margin is insufficient.
+2026-03-26 17:11:22 | ERROR    | trading_bot | BinanceAPIError: Binance API error -2019: Margin is insufficient.
+2026-03-26 17:11:37 | INFO     | trading_bot | Logging initialised. Log file: C:\Users\Rinku\Downloads\trading_bot\trading_bot\logs\trading_bot_20260326.log
+2026-03-26 17:11:37 | INFO     | trading_bot | Testnet ping successful.
+2026-03-26 17:12:30 | INFO     | trading_bot | CLI dispatch — symbol=BTCUSDT side=BUY type=MARKET qty=1.0 price=None stop=None
+2026-03-26 17:12:30 | INFO     | trading_bot | Submitting MARKET BUY BTCUSDT qty=1.0
+2026-03-26 17:12:30 | INFO     | trading_bot | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'TYPE': 'MARKET', 'quantity': 1.0}
+2026-03-26 17:12:30 | ERROR    | trading_bot | API error -2019: Margin is insufficient.
+2026-03-26 17:12:30 | ERROR    | trading_bot | BinanceAPIError during interactive order: Binance API error -2019: Margin is insufficient.
+2026-03-26 18:03:03 | INFO     | trading_bot | CLI dispatch — symbol=ETHBTC side=BUY type=MARKET qty=0.01 price=None stop=None
+2026-03-26 18:03:03 | INFO     | trading_bot | Submitting MARKET BUY ETHBTC qty=0.01
+2026-03-26 18:03:03 | INFO     | trading_bot | Placing order: {'symbol': 'ETHBTC', 'side': 'BUY', 'TYPE': 'MARKET', 'quantity': 0.01}
+2026-03-26 18:03:03 | ERROR    | trading_bot | API error -4164: Order's notional must be no smaller than 0.001 (unless you choose reduce only).
+2026-03-26 18:03:03 | ERROR    | trading_bot | BinanceAPIError during interactive order: Binance API error -4164: Order's notional must be no smaller than 0.001 (unless you choose reduce only).
+2026-03-26 18:03:43 | INFO     | trading_bot | CLI dispatch — symbol=ETHBTC side=BUY type=MARKET qty=1.0 price=None stop=None
+2026-03-26 18:03:43 | INFO     | trading_bot | Submitting MARKET BUY ETHBTC qty=1.0
+2026-03-26 18:03:43 | INFO     | trading_bot | Placing order: {'symbol': 'ETHBTC', 'side': 'BUY', 'TYPE': 'MARKET', 'quantity': 1.0}
+2026-03-26 18:03:44 | INFO     | trading_bot | Order response: {'orderId': 66499119, 'symbol': 'ETHBTC', 'status': 'NEW', 'clientOrderId': '7bYbSsgxIcylyCMrZT7rpZ', 'price': '0.000000', 'avgPrice': '0.00', 'origQty': '1.00', 'executedQty': '0.00', 'cumQty': '0.00', 'cumQuote': '0.00000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.000000', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1774528423478}
+2026-03-26 18:04:32 | INFO     | trading_bot | Logging initialised. Log file: C:\Users\Rinku\Downloads\trading_bot\trading_bot\logs\trading_bot_20260326.log
+2026-03-26 18:04:32 | INFO     | trading_bot | Testnet ping successful.
+2026-03-26 18:04:52 | INFO     | trading_bot | CLI dispatch — symbol=ETHBTC side=SELL type=MARKET qty=1.0 price=None stop=None
+2026-03-26 18:04:52 | INFO     | trading_bot | Submitting MARKET SELL ETHBTC qty=1.0
+2026-03-26 18:04:52 | INFO     | trading_bot | Placing order: {'symbol': 'ETHBTC', 'side': 'SELL', 'TYPE': 'MARKET', 'quantity': 1.0}
+2026-03-26 18:04:53 | INFO     | trading_bot | Order response: {'orderId': 66499455, 'symbol': 'ETHBTC', 'status': 'NEW', 'clientOrderId': 'b0h8jjqAQLL4g6NNjAXREX', 'price': '0.000000', 'avgPrice': '0.00', 'origQty': '1.00', 'executedQty': '0.00', 'cumQty': '0.00', 'cumQuote': '0.00000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.000000', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1774528492591}
+2026-03-26 18:14:39 | INFO     | trading_bot | Logging initialised. Log file: C:\Users\Rinku\Downloads\trading_bot\trading_bot\logs\trading_bot_20260326.log
+2026-03-26 18:14:40 | INFO     | trading_bot | Testnet ping successful.
+2026-03-26 18:15:25 | INFO     | trading_bot | CLI dispatch — symbol=ETHUDT side=BUY type=MARKET qty=2.0 price=None stop=None
+2026-03-26 18:15:25 | INFO     | trading_bot | Submitting MARKET BUY ETHUDT qty=2.0
+2026-03-26 18:15:25 | INFO     | trading_bot | Placing order: {'symbol': 'ETHUDT', 'side': 'BUY', 'TYPE': 'MARKET', 'quantity': 2.0}
+2026-03-26 18:15:25 | ERROR    | trading_bot | API error -1121: Invalid symbol.
+2026-03-26 18:15:25 | ERROR    | trading_bot | BinanceAPIError during interactive order: Binance API error -1121: Invalid symbol.
+2026-03-26 18:16:10 | INFO     | trading_bot | CLI dispatch — symbol=ETHUSDT side=BUY type=MARKET qty=2.0 price=None stop=None
+2026-03-26 18:16:10 | INFO     | trading_bot | Submitting MARKET BUY ETHUSDT qty=2.0
+2026-03-26 18:16:10 | INFO     | trading_bot | Placing order: {'symbol': 'ETHUSDT', 'side': 'BUY', 'TYPE': 'MARKET', 'quantity': 2.0}
+2026-03-26 18:16:10 | INFO     | trading_bot | Order response: {'orderId': 8619517599, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'IiqTbuqiIvIMfN6kyQGQsn', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '2.000', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1774529169773}

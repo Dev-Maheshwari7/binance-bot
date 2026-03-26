@@ -1,0 +1,24 @@
+2025-03-26 10:12:01 | INFO     | trading_bot | Logging initialised. Log file: logs/trading_bot_20250326.log
+2025-03-26 10:12:01 | DEBUG    | trading_bot | BinanceClient created (testnet).
+2025-03-26 10:12:02 | INFO     | trading_bot | CLI dispatch — symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None stop=None
+2025-03-26 10:12:02 | INFO     | trading_bot | Submitting MARKET BUY BTCUSDT qty=0.001
+2025-03-26 10:12:02 | INFO     | trading_bot | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2025-03-26 10:12:02 | DEBUG    | trading_bot | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1711447922341, 'signature': 'a3f8...'}
+2025-03-26 10:12:02 | DEBUG    | trading_bot | RESPONSE 200 https://testnet.binancefuture.com/fapi/v1/order  body={"orderId":4751823,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"testnet_abc123","price":"0","avgPrice":"67482.10","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"67.48210","timeInForce":"GTC","type":"MARKET","side":"BUY"}
+2025-03-26 10:12:02 | INFO     | trading_bot | Order response: {'orderId': 4751823, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'avgPrice': '67482.10', 'executedQty': '0.001', 'type': 'MARKET', 'side': 'BUY'}
+2025-03-26 10:15:44 | INFO     | trading_bot | Logging initialised. Log file: logs/trading_bot_20250326.log
+2025-03-26 10:15:44 | DEBUG    | trading_bot | BinanceClient created (testnet).
+2025-03-26 10:15:45 | INFO     | trading_bot | CLI dispatch — symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=70000.0 stop=None
+2025-03-26 10:15:45 | INFO     | trading_bot | Submitting LIMIT SELL BTCUSDT qty=0.001 price=70000.0 TIF=GTC
+2025-03-26 10:15:45 | INFO     | trading_bot | Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 70000.0, 'timeInForce': 'GTC'}
+2025-03-26 10:15:45 | DEBUG    | trading_bot | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 70000.0, 'timeInForce': 'GTC', 'timestamp': 1711448145902, 'signature': 'c9d1...'}
+2025-03-26 10:15:46 | DEBUG    | trading_bot | RESPONSE 200 https://testnet.binancefuture.com/fapi/v1/order  body={"orderId":4751901,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"testnet_def456","price":"70000","avgPrice":"0","origQty":"0.001","executedQty":"0","cumQty":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL"}
+2025-03-26 10:15:46 | INFO     | trading_bot | Order response: {'orderId': 4751901, 'symbol': 'BTCUSDT', 'status': 'NEW', 'price': '70000', 'avgPrice': '0', 'executedQty': '0', 'type': 'LIMIT', 'side': 'SELL'}
+2025-03-26 10:18:30 | INFO     | trading_bot | Logging initialised. Log file: logs/trading_bot_20250326.log
+2025-03-26 10:18:30 | DEBUG    | trading_bot | BinanceClient created (testnet).
+2025-03-26 10:18:31 | INFO     | trading_bot | CLI dispatch — symbol=ETHUSDT side=SELL type=STOP_MARKET qty=0.01 price=None stop=2900.0
+2025-03-26 10:18:31 | INFO     | trading_bot | Submitting STOP_MARKET SELL ETHUSDT qty=0.01 stopPrice=2900.0
+2025-03-26 10:18:31 | INFO     | trading_bot | Placing order: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.01, 'stopPrice': 2900.0, 'closePosition': 'false'}
+2025-03-26 10:18:31 | DEBUG    | trading_bot | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.01, 'stopPrice': 2900.0, 'closePosition': 'false', 'timestamp': 1711448311754, 'signature': 'e7a2...'}
+2025-03-26 10:18:32 | DEBUG    | trading_bot | RESPONSE 200 https://testnet.binancefuture.com/fapi/v1/order  body={"orderId":4751955,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"testnet_ghi789","stopPrice":"2900","avgPrice":"0","origQty":"0.01","executedQty":"0","type":"STOP_MARKET","side":"SELL"}
+2025-03-26 10:18:32 | INFO     | trading_bot | Order response: {'orderId': 4751955, 'symbol': 'ETHUSDT', 'status': 'NEW', 'stopPrice': '2900', 'executedQty': '0', 'type': 'STOP_MARKET', 'side': 'SELL'}
