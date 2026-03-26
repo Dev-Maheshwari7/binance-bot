@@ -234,4 +234,7 @@ requests>=2.31.0
 
 <img width="859" height="425" alt="image" src="https://github.com/user-attachments/assets/8ae43719-c82f-44c6-b600-5beff63bb816" />
 
+## All the logs are saved aswell
+<img width="1346" height="323" alt="image" src="https://github.com/user-attachments/assets/ce836cbe-8bd2-4bd0-a9e5-6251f3522d11" />
+
 
