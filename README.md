@@ -221,3 +221,17 @@ A sample log file is included in `logs/` demonstrating a MARKET order, a LIMIT o
 ```
 requests>=2.31.0
 ```
+
+
+<img width="753" height="637" alt="image" src="https://github.com/user-attachments/assets/286e5653-f260-46b5-bd71-75785a2463d1" />
+<img width="775" height="606" alt="image" src="https://github.com/user-attachments/assets/7b5bf162-a10f-4ec9-be0e-6e8380ec92f1" />
+
+## Which gets updated in the dashboard as well.
+
+<img width="1506" height="779" alt="image" src="https://github.com/user-attachments/assets/d24db13e-1fb5-4af6-8dad-4806e75e3e08" />
+
+## Another way to do is simply by giving details in the CLI single command itself
+
+<img width="859" height="425" alt="image" src="https://github.com/user-attachments/assets/8ae43719-c82f-44c6-b600-5beff63bb816" />
+
+
